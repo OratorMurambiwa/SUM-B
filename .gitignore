@@ -1,0 +1,15 @@
+# build artifacts
+build/
+
+# csv output
+data/results.csv
+
+# python cache
+__pycache__/
+*.pyc
+
+# venv (if you ever create one)
+.venv/
+
+# OS junk
+.DS_Store
